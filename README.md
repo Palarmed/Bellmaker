@@ -8,7 +8,7 @@
 
 Windows может предупредить о неизвестном издателе: «Подробнее» → «Выполнить в любом случае».
 
-Без лаунчера: [архив с игрой](https://github.com/Palarmed/Bellmaker/raw/builds/Bellmaker-win64.zip) — распакуй целиком и запусти `Bellmaker.exe`.
+Без лаунчера: [архив с игрой](https://github.com/Palarmed/Bellmaker/releases/latest/download/Bellmaker-win64.zip) — распакуй целиком и запусти `Bellmaker.exe`.
 
 | Клавиша | Действие |
 |---|---|
