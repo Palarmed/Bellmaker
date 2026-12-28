@@ -1,4 +1,4 @@
-version=2026.12.27-1923
-url=https://github.com/Palarmed/Bellmaker/releases/download/2026.12.27-1923/Bellmaker-win64.zip
-size=105435264
-sha256=e57477fea6675565757e6a6a03bddbf0e9cc94578d1ca20b369103baffe22802
+version=2026.12.28-1204
+url=https://github.com/Palarmed/Bellmaker/releases/download/2026.12.28-1204/Bellmaker-win64.zip
+size=105848777
+sha256=de2e832075a418be80a316cdefaeaf467ab3997bae346a641d0b5ba2702a54c0
